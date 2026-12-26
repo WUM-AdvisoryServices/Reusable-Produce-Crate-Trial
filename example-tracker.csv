@@ -1,0 +1,2 @@
+shipment_id,pair_code,packaging,arrived_kg,damaged_kg,packaging_cost_pkr,crates_due,crates_returned
+PC-001,P01,crate,48,2,300,4,3
